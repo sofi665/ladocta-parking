@@ -253,7 +253,7 @@ public class PagoServiceImpl implements PagoService {
         PreferenceRequest request = PreferenceRequest.builder()
                 .items(List.of(item))
                 .backUrls(backUrls)
-                .notificationUrl("https://unlaureled-lyndon-pseudolegal.ngrok-free.dev/api/pagos/webhook")
+                .notificationUrl("https://sensuously-recreational-nisha.ngrok-free.dev/api/pagos/webhook")
                 .externalReference(String.valueOf(pago.getId()))
                 .build();
 
@@ -363,7 +363,7 @@ public class PagoServiceImpl implements PagoService {
 
             PreferenceRequest request = PreferenceRequest.builder()
                     .items(List.of(item))
-                    .notificationUrl("https://unlaureled-lyndon-pseudolegal.ngrok-free.dev/api/pagos/webhook")
+                    .notificationUrl("https://sensuously-recreational-nisha.ngrok-free.dev/api/pagos/webhook")
                     .externalReference(String.valueOf(pago.getId()))
                     .build();
 
